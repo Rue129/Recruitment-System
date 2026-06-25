@@ -1,0 +1,20 @@
+# Cấu hình database (chứa mật khẩu - không được push lên)
+config/database.php
+
+# File upload của người dùng
+assets/uploads/avatars/*
+assets/uploads/cvs/*
+assets/uploads/logos/*
+
+# Giữ lại file index.php bảo vệ thư mục
+!assets/uploads/avatars/index.php
+!assets/uploads/cvs/index.php
+!assets/uploads/logos/index.php
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/

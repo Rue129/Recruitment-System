@@ -1,0 +1,23 @@
+# RecruitPro - XAMPP Apache Config
+Options -Indexes
+
+# Block sensitive files only
+<FilesMatch "\.(sql|log|env|sh|bak)$">
+    Order Allow,Deny
+    Deny from all
+</FilesMatch>
+
+# PHP Settings for uploads
+<IfModule mod_php.c>
+    php_value upload_max_filesize 10M
+    php_value post_max_size 12M
+    php_value max_execution_time 60
+    php_value memory_limit 128M
+</IfModule>
+
+<IfModule mod_php8.c>
+    php_value upload_max_filesize 10M
+    php_value post_max_size 12M
+    php_value max_execution_time 60
+    php_value memory_limit 128M
+</IfModule>
